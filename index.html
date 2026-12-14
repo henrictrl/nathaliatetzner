@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Nathalia Tetzner | Jornalista</title>
+    <meta name="description" content="Textos jornalísticos e produções audiovisuais." />
+
+    <meta property="og:title" content="Nathalia Tetzner | Jornalista" />
+    <meta property="og:description" content="Textos jornalísticos e produções audiovisuais." />
+    <meta property="og:image" content="assets/img/retrato-nathalia.jpg" />
+    <meta property="og:locale" content="pt_BR" />
+
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+
+  <body class="home">
+    <a href="#conteudo" class="skip">Pular para o conteúdo</a>
+
+    <header class="top">
+      <div class="wrap">
+        <a href="./" class="brand">Nathalia T.</a>
+        <nav class="nav">
+          <a href="#trabalhos">Trabalhos</a>
+          <a href="#imprensa">Imprensa</a>
+          <a href="#sobre">Sobre</a>
+          <a href="#contato">Contato</a>
+        </nav>
+        <button class="menu-btn" id="abrir-menu" aria-label="Abrir menu" aria-expanded="false">
+          <svg width="22" height="14" viewBox="0 0 22 14" aria-hidden="true">
+            <path d="M0 1h22M0 7h22M0 13h22" stroke="currentColor" stroke-width="1.5" />
+          </svg>
+        </button>
+      </div>
+    </header>
+
+    <div class="drawer" id="menu">
+      <button class="menu-btn close" aria-label="Fechar menu">
+        <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+          <path d="M2 2l16 16M18 2L2 18" stroke="currentColor" stroke-width="1.5" />
+        </svg>
+      </button>
+      <a href="#trabalhos">Trabalhos</a>
+      <a href="#imprensa">Imprensa</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#contato">Contato</a>
+    </div>
+
+    <main id="conteudo">
+      <!-- abertura: fundo rosado, duas matérias em destaque e os prêmios logo abaixo (a foto fica no Sobre) -->
+      <section class="abertura">
+        <div class="wrap">
+          <div class="head">
+            <h1>Trabalhos</h1>
+            <p>Textos jornalísticos e produções audiovisuais de Nathalia Tetzner, jornalista pela Unesp e trainee do Valor Econômico e do Estadão.</p>
+          </div>
+
+          <div class="cards" id="cards"></div>
+
+          <div class="facts">
+            <div>
+              <b>Prêmio Expocom Nacional</b>
+              <span>2024 · Melhor Reportagem Investigativa ou de Dados</span>
+            </div>
+            <div>
+              <b>Pacto Federativo</b>
+              <span>Série documental de cinco episódios, disponível no Globoplay</span>
+            </div>
+            <div>
+              <b>Trainee Valor e Estadão</b>
+              <span>2026 · Valor Econômico (Grupo Globo) e Estadão</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="trabalhos" class="wrap section todos">
+        <div class="head">
+          <h2>Todos os trabalhos</h2>
+        </div>
+
+        <!-- filtros: editorias numa linha só (rola no celular), formato + busca embaixo -->
+        <div class="filters">
+          <div class="ed-scroll" id="ed-scroll">
+            <div class="tabs ed-tabs" id="tabs-ed" role="group" aria-label="Editorias"></div>
+            <span class="ind" aria-hidden="true"></span>
+          </div>
+          <div class="filters-sub">
+            <div class="seg">
+              <div class="tabs seg-tabs" id="tabs-tipo" role="group" aria-label="Formato"></div>
+              <span class="ind" aria-hidden="true"></span>
+            </div>
+            <label class="search-box">
+              <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M13 13l4 4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+              <input class="search" id="busca" type="search" placeholder="Buscar por título ou veículo" aria-label="Buscar" />
+            </label>
+          </div>
+        </div>
+
+        <div class="list-head">
+          <span>Imagem</span>
+          <span>Data</span>
+          <span>Título</span>
+          <span>Veículo</span>
+          <span>Editoria</span>
+        </div>
+        <div id="lista"></div>
+
+        <div class="more-wrap">
+          <button class="btn" id="mais" type="button">Mostrar mais</button>
+          <span class="count" id="total"></span>
+        </div>
+      </section>
+
+      <section class="wrap outlets">
+        <h2>Publicado em</h2>
+        <div class="outlet-grid" id="veiculos"></div>
+      </section>
+
+      <section id="imprensa" class="wrap section">
+        <div class="head">
+          <h2>Imprensa</h2>
+        </div>
+        <div class="press" id="imprensa-lista"></div>
+      </section>
+
+      <section id="sobre" class="wrap section">
+        <div class="head">
+          <h2>Sobre</h2>
+        </div>
+
+        <div class="about">
+          <figure class="portrait">
+            <img src="assets/img/retrato-nathalia.jpg" alt="Nathalia Tetzner" width="960" height="1200" loading="lazy" />
+          </figure>
+          <div class="bio">
+            <p>
+              Sou jornalista formada pela Universidade Estadual Paulista "Júlio de Mesquita Filho" (Unesp) e sempre
+              enxerguei o jornalismo como um espaço onde posso unir curiosidade, criatividade e o compromisso de contar
+              boas histórias. Desde a minha formação, tive a oportunidade de experimentar diferentes plataformas: escrevi
+              resenhas e críticas culturais para o Persona, mergulhei no universo da Fórmula 1 produzindo artigos para o
+              Blog F1, explorei o meio audiovisual na TV Unesp e a reportagem televisiva na TV TODODIA. Além disso, atuei
+              como trainee do Jornal O Estado de S. Paulo (Estadão) e do Valor Econômico (Grupo Globo) em 2026.
+            </p>
+            <p>
+              Essas experiências me ensinaram a dedicar uma atenção minuciosa aos detalhes de cada reportagem, sem nunca
+              perder de vista o contexto geral; algo que considero essencial para um jornalismo de qualidade. Em 2024,
+              esse olhar foi reconhecido quando recebi o prêmio Expocom Nacional de melhor reportagem investigativa ou de
+              dados, uma conquista que fortaleceu ainda mais o meu desejo de continuar trilhando caminhos que combinem
+              rigor investigativo e narrativas humanas.
+            </p>
+            <div class="ctas">
+              <a href="assets/docs/curriculo-nathalia-tetzner.pdf" class="btn" target="_blank">Currículo (PDF)</a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="contato" class="contact">
+      <div class="wrap">
+        <div>
+          <h2>Entre em contato!</h2>
+          <p>Você pode me enviar uma mensagem diretamente pelas redes sociais ou pelo e-mail.</p>
+        </div>
+        <div class="links">
+          <span class="label">E-mail</span>
+          <div class="mail-row">
+            <a href="mailto:nathaliatetznerjor@gmail.com" class="mail">nathaliatetznerjor@gmail.com</a>
+            <button type="button" class="copy" id="copiar-email">Copiar</button>
+          </div>
+          <div class="pills">
+            <a class="pill" href="https://www.linkedin.com/in/nathalia-tetzner-966920233/" target="_blank">LinkedIn <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.4" fill="none" /></svg></a>
+            <a class="pill" href="https://www.estadao.com.br/autores/nathalia-tetzner/" target="_blank">Página no Estadão <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 9l6-6M4 3h5v5" stroke="currentColor" stroke-width="1.4" fill="none" /></svg></a>
+            <a class="pill" href="assets/docs/curriculo-nathalia-tetzner.pdf" target="_blank">Currículo (PDF) <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="M6 2v7M3 6l3 3 3-3M2 11h8" stroke="currentColor" stroke-width="1.4" fill="none" /></svg></a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <div class="foot">
+      <div class="wrap">
+        <span>© 2026 Nathalia Tetzner</span>
+        <a href="#conteudo">Voltar ao topo</a>
+      </div>
+    </div>
+
+    <script src="assets/js/data.js"></script>
+    <script src="assets/js/main.js"></script>
+  </body>
+</html>
