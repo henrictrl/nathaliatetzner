@@ -1,6 +1,8 @@
 # Site da Nathalia Tetzner
 
-HTML, CSS e JavaScript puros, sem build. Abra `index.html` no navegador.
+Portfólio da jornalista Nathalia Tetzner, no ar em https://nathaliatetzner.com.
+
+HTML, CSS e JavaScript puros, sem build. Para ver localmente, abra `index.html` no navegador.
 
 ## Estrutura
 - `index.html`: página inicial (hero, trabalhos, imprensa, Ciclo MEI, sobre, contato)
@@ -14,10 +16,8 @@ HTML, CSS e JavaScript puros, sem build. Abra `index.html` no navegador.
 ## Adicionar um trabalho
 Em `assets/js/data.js`, copie uma linha de `TRABALHOS`, troque título (`t`), veículo (`v`), data (`d`), editoria (`ed`), formato (`tipo`), descrição (`desc`), link (`u`) e imagem (`img`). Coloque a imagem em `assets/img/`. `destaque: true` leva o trabalho para os cards do topo.
 
-## Publicar no GitHub Pages
-1. Crie um repositório e envie o conteúdo desta pasta.
-2. Settings › Pages › Branch `main`, pasta `/ (root)`.
-3. Para usar o domínio nathaliatetzner.com, aponte o DNS para o GitHub Pages e preencha o campo Custom domain.
+## Publicação
+O site sai pelo GitHub Pages a partir da branch `main`. O domínio fica no arquivo `CNAME`.
 
 ## Pendências
 - Link do Canal do Ciclo MEI no WhatsApp (os textos citam o canal, mas o site atual não traz o link).
