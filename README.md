@@ -1,6 +1,6 @@
 # Site da Nathalia Tetzner
 
-Portfólio da jornalista Nathalia Tetzner, no ar em https://nathaliatetzner.com.
+Portfólio da jornalista Nathalia Tetzner.
 
 HTML, CSS e JavaScript puros, sem build. Para ver localmente, abra `index.html` no navegador.
 
@@ -17,7 +17,7 @@ HTML, CSS e JavaScript puros, sem build. Para ver localmente, abra `index.html` 
 Em `assets/js/data.js`, copie uma linha de `TRABALHOS`, troque título (`t`), veículo (`v`), data (`d`), editoria (`ed`), formato (`tipo`), descrição (`desc`), link (`u`) e imagem (`img`). Coloque a imagem em `assets/img/`. `destaque: true` leva o trabalho para os cards do topo.
 
 ## Publicação
-O site sai pelo GitHub Pages a partir da branch `main`. O domínio fica no arquivo `CNAME`.
+O site sai pelo GitHub Pages a partir da branch `main`. O domínio (nathaliatetzner.com) fica no arquivo `CNAME`.
 
 ## Pendências
 - Link do Canal do Ciclo MEI no WhatsApp (os textos citam o canal, mas o site atual não traz o link).
